@@ -1,0 +1,19 @@
+{
+  "active_strategy_ids": [
+    "stg-example-c",
+    "stg-example-e",
+    "stg-example-d",
+    "stg-example-f"
+  ],
+  "analysis_date": "2026-09-11",
+  "baseline_sha": "0000000000000000000000000000000000000000",
+  "manifest_digest": "51b3f8284e15b402dbdf0f3f5132838b685bde53006e28d5b8366b3125151314",
+  "output_artifacts": {
+    "strategy-performance.json": {
+      "path": "exports/method-validation/b2/strategy-performance.json",
+      "sha256": "4086a51e5c83c48be529c536d7b7fdad69fc773e579ea0e24d38bf9ba9e60a8f"
+    }
+  },
+  "schema_version": "method-validation-b2.v1",
+  "synthetic": true
+}

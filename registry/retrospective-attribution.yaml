@@ -1,0 +1,24 @@
+registry_version: retrospective-attribution-registry.v1
+
+# Which entry expressions a rule version accepts, and the components each one needs.
+# All names are examples.
+entry_expressions:
+  - strategy_id: stg-example-e
+    rule_version: stg-example-e:v1
+    expression_id: expression-1
+    required_components: [TRIGGER_A, TRIGGER_B]
+
+# Extra context a trade can cite. These are not strategies.
+confluence_contexts:
+  - context_id: example_c
+    status: active
+    display_name: Example Strategy C
+    aliases: [example-c, example c]
+  - context_id: context_1
+    status: active
+    display_name: Example context 1
+    aliases: [context one]
+  - context_id: context_2
+    status: active
+    display_name: Example context 2
+    aliases: []

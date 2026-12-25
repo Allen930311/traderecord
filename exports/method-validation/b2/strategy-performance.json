@@ -1,0 +1,22 @@
+{
+  "schema_version": "method-validation-b2.v1",
+  "strategies": [
+    {
+      "rule_observability": [],
+      "strategy_id": "stg-example-c"
+    },
+    {
+      "rule_observability": [],
+      "strategy_id": "stg-example-e"
+    },
+    {
+      "rule_observability": [],
+      "strategy_id": "stg-example-d"
+    },
+    {
+      "rule_observability": [],
+      "strategy_id": "stg-example-f"
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,179 @@
+version_id: stg-example-a:v2
+rule_version: stg-example-a:v2
+schema_version: strategy-rule-version.v1
+status: active
+strategy_id: stg-example-a
+lifecycle_at_freeze: active
+classification: independent_system
+parent_strategy_id: null
+freeze_date: '2026-10-13'
+freeze_baseline_sha: '0000000000000000000000000000000000000000'
+authority_class: synthetic_example
+effective_from: '2026-10-12'
+effective_to: null
+supersedes: stg-example-a:v1
+evidence_refs:
+- evidence_id: example_a.evidence_1
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+- evidence_id: example_a.evidence_2
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: execution
+  tier: synthetic_example
+rule_surface:
+  identity: Synthetic example text; replace with your own strategy definition.
+  context: Synthetic example text; replace with your own strategy definition.
+  direction: Synthetic example text; replace with your own strategy definition.
+  timeframe: Synthetic example text; replace with your own strategy definition.
+  prerequisites: Synthetic example text; replace with your own strategy definition.
+  setup_sequence: Synthetic example text; replace with your own strategy definition.
+  entry_trigger: Synthetic example text; replace with your own strategy definition.
+  invalidation: Synthetic example text; replace with your own strategy definition.
+  target_exit: Synthetic example text; replace with your own strategy definition.
+  disqualifiers: Synthetic example text; replace with your own strategy definition.
+research_spec_label: Synthetic example rule version
+unresolved:
+- item_id: example_a.open_item_1
+  claim_class: CONTEXT
+  status: unresolved
+  blocking: false
+  eligibility_impact: false
+  decision_packet: Synthetic example text; replace with your own strategy definition.
+- item_id: example_a.open_item_2
+  claim_class: EXECUTION
+  status: unresolved
+  blocking: false
+  eligibility_impact: false
+  decision_packet: Synthetic example text; replace with your own strategy definition.
+rules:
+- rule_id: example_a.rule_2
+  category: setup
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_2
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: REQUIRED
+  statement: Synthetic example rule example_a.rule_2.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_7
+  category: setup
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_7
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: REQUIRED
+  statement: Synthetic example rule example_a.rule_7.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_4
+  category: trigger
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_4
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: REQUIRED
+  statement: Synthetic example rule example_a.rule_4.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_6
+  category: risk
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_6
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: RISK/INVALIDATION
+  statement: Synthetic example rule example_a.rule_6.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_1
+  category: trigger
+  required: false
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_1
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: EXECUTION
+  statement: Synthetic example rule example_a.rule_1.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_5
+  category: exit
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_5
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: TARGET/EXIT
+  statement: Synthetic example rule example_a.rule_5.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_8
+  category: exit
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_8
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: TARGET/EXIT
+  statement: Synthetic example rule example_a.rule_8.
+  evidence_refs:
+  - example_a.evidence_1
+- rule_id: example_a.rule_3
+  category: risk
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_a_tag_3
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: RISK/INVALIDATION
+  statement: Synthetic example rule example_a.rule_3.
+  evidence_refs:
+  - example_a.evidence_1

@@ -1,0 +1,130 @@
+registry_version: strategy-registry.v1
+strategies:
+- strategy_id: stg-example-c
+  display_name: Example Strategy C
+  classification: independent_system
+  status: active
+  legacy_aliases:
+  - example-c
+  - example_c
+  rule_versions:
+  - stg-example-c:v1
+- strategy_id: stg-example-d
+  display_name: Example Strategy D
+  classification: independent_system
+  status: active
+  legacy_aliases:
+  - example-d
+  - example_d
+  rule_versions:
+  - stg-example-d:v1
+- strategy_id: stg-example-a
+  display_name: Example Strategy A
+  classification: independent_system
+  status: active
+  legacy_aliases:
+  - example-a
+  - example_a
+  rule_versions:
+  - stg-example-a:v2
+- strategy_id: stg-example-b
+  display_name: Example Strategy B
+  classification: independent_system
+  status: retired
+  retired_on: '2026-01-31'
+  legacy_aliases:
+  - example-b
+  - example_b
+  rule_versions:
+  - stg-example-b:v1
+- strategy_id: stg-example-e
+  display_name: Example Strategy E
+  classification: independent_system
+  status: active
+  variants:
+  - example-f
+  - example-g
+  legacy_aliases:
+  - example-e
+  - example_e
+  rule_versions:
+  - stg-example-e:v1
+- strategy_id: stg-example-f
+  display_name: Example Strategy F
+  classification: variant
+  parent_strategy_id: stg-example-e
+  status: active
+  legacy_aliases:
+  - example-f
+  - example_f
+  rule_versions:
+  - stg-example-f:v1
+- strategy_id: stg-example-g
+  display_name: Example Strategy G
+  classification: variant
+  parent_strategy_id: stg-example-e
+  status: retired
+  retired_on: '2026-01-31'
+  legacy_aliases:
+  - example-g
+  - example_g
+  rule_versions: []
+- strategy_id: stg-example-h
+  display_name: Example Strategy H
+  classification: experimental
+  status: experimental
+  legacy_aliases:
+  - example-h
+  - example_h
+  rule_versions: []
+- strategy_id: stg-example-i
+  display_name: Example Strategy I
+  classification: experimental
+  status: experimental
+  legacy_aliases:
+  - example-i
+  - example_i
+  rule_versions: []
+- strategy_id: stg-example-j
+  display_name: Example Strategy J
+  classification: experimental
+  status: experimental
+  legacy_aliases:
+  - example-j
+  - example_j
+  rule_versions: []
+- strategy_id: stg-example-k
+  display_name: Example Strategy K
+  classification: experimental
+  status: experimental
+  legacy_aliases:
+  - example-k
+  - example_k
+  rule_versions: []
+- strategy_id: stg-example-l
+  display_name: Example Strategy L
+  classification: independent_system
+  status: retired
+  retired_on: '2026-01-31'
+  legacy_aliases:
+  - example-l
+  - example_l
+  rule_versions: []
+- strategy_id: stg-example-m
+  display_name: Example Strategy M
+  classification: independent_system
+  status: retired
+  retired_on: '2026-01-31'
+  legacy_aliases:
+  - example-m
+  - example_m
+  rule_versions: []
+- strategy_id: stg-example-n
+  display_name: Example Strategy N
+  classification: independent_system
+  status: retired
+  retired_on: '2026-01-31'
+  legacy_aliases:
+  - example-n
+  - example_n
+  rule_versions: []

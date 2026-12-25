@@ -1,0 +1,163 @@
+version_id: stg-example-e:v1
+rule_version: stg-example-e:v1
+schema_version: strategy-rule-version.v1
+status: active
+strategy_id: stg-example-e
+lifecycle_at_freeze: active
+classification: independent_system
+parent_strategy_id: null
+freeze_date: '2026-09-11'
+freeze_baseline_sha: '0000000000000000000000000000000000000000'
+authority_class: synthetic_example
+effective_from: null
+effective_to: null
+supersedes: null
+evidence_refs:
+- evidence_id: example_e.evidence_1
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+- evidence_id: example_e.evidence_2
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+- evidence_id: example_e.evidence_3
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+- evidence_id: example_e.evidence_4
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+- evidence_id: example_e.evidence_5
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+- evidence_id: example_e.evidence_6
+  source_ref: examples/strategy-definition.md
+  locator: synthetic
+  timing: pre_trade
+  tier: synthetic_example
+rule_surface:
+  identity: Synthetic example text; replace with your own strategy definition.
+  context: Synthetic example text; replace with your own strategy definition.
+  direction: Synthetic example text; replace with your own strategy definition.
+  timeframe: Synthetic example text; replace with your own strategy definition.
+  prerequisites: Synthetic example text; replace with your own strategy definition.
+  setup_sequence: Synthetic example text; replace with your own strategy definition.
+  entry_trigger: Synthetic example text; replace with your own strategy definition.
+  invalidation: Synthetic example text; replace with your own strategy definition.
+  target_exit: Synthetic example text; replace with your own strategy definition.
+  disqualifiers: Synthetic example text; replace with your own strategy definition.
+entry_logic:
+  mode: any_of
+  alternatives:
+  - expression_1
+  - expression_2
+  - expression_3
+unresolved:
+- item_id: example_e.open_item_1
+  claim_class: UNRESOLVED
+  status: unresolved
+  blocking: false
+  eligibility_impact: false
+  decision_packet: Synthetic example text; replace with your own strategy definition.
+rules:
+- rule_id: example_e.identity
+  category: setup
+  required: true
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: example_e
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: REQUIRED
+  statement: Synthetic example rule example_e.identity.
+  evidence_refs:
+  - example_e.evidence_1
+  - example_e.evidence_2
+  - example_e.evidence_3
+- rule_id: example_e.entry_expression
+  category: setup
+  required: true
+  operator: in
+  operands:
+    field: strategy.variant
+    values:
+    - expression-1
+    - expression-2
+    - expression-3
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: REQUIRED
+  statement: Synthetic example rule example_e.entry_expression.
+  evidence_refs:
+  - example_e.evidence_1
+  - example_e.evidence_2
+  - example_e.evidence_3
+  - example_e.evidence_4
+  - example_e.evidence_6
+- rule_id: example_e.rule_4
+  category: confirmation
+  required: false
+  operator: tag_present
+  operands:
+    field: strategy.setup_tags
+    value: trigger_a
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: OPTIONAL/CONFIRMATION
+  statement: Synthetic example rule example_e.rule_4.
+  evidence_refs:
+  - example_e.evidence_4
+  - example_e.evidence_5
+  - example_e.evidence_6
+- rule_id: example_e.rule_3
+  category: risk
+  required: true
+  operator: exists
+  operands:
+    field: plan.stop_loss_price
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: RISK/INVALIDATION
+  statement: Synthetic example rule example_e.rule_3.
+  evidence_refs:
+  - example_e.evidence_2
+  - example_e.evidence_3
+  - example_e.evidence_4
+- rule_id: example_e.rule_5
+  category: exit
+  required: true
+  operator: exists
+  operands:
+    field: plan.target_price
+  allowed_evidence_timing:
+  - pre_trade
+  evidence_requirements:
+  - manual_note
+  - chart_snapshot
+  claim_class: TARGET/EXIT
+  statement: Synthetic example rule example_e.rule_5.
+  evidence_refs:
+  - example_e.evidence_3
+  - example_e.evidence_4
+  - example_e.evidence_6

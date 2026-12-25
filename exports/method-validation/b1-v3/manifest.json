@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "dataset": {
+      "path": "exports/method-validation/b1-v3/canonical-trade-dataset.jsonl",
+      "sha256": "a6d511483cf68f2ca456acedffe0753bab230b0a60f0f8f8f4f13f7b626e833e"
+    },
+    "episode_resolution": {
+      "path": "canonical/adjudications/method-validation/episode-identity-resolution-20260911.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "baseline_sha": "0000000000000000000000000000000000000000",
+  "counts": {
+    "performance_countable_episode_count": 12,
+    "source_rows": 12
+  },
+  "dataset_version": "method-validation-b1.v3",
+  "generated_at": "2026-09-11T00:00:00Z",
+  "manifest_digest": "777de0ddc8b136955effd572ee981ee0a2a201574f5910931a540806941d479a",
+  "schema_version": "method-validation-b1.v3",
+  "synthetic": true
+}

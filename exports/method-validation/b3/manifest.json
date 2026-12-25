@@ -1,0 +1,47 @@
+{
+  "active_strategy_ids": [
+    "stg-example-c",
+    "stg-example-e",
+    "stg-example-d",
+    "stg-example-f"
+  ],
+  "freeze_baseline_sha": "0000000000000000000000000000000000000000",
+  "freeze_date": "2026-09-11",
+  "manifest_digest": "77af215c9b46a740d8549fdbde5af8c96a3fbf907ba61a1486ab5333ed54ee06",
+  "schema_version": "method-validation-b3.v1",
+  "strategy_versions": [
+    {
+      "freeze_status": "frozen",
+      "lifecycle_at_freeze": "active",
+      "rule_definition_sha256": "c9dc80e38332f03d13bc4dd57ad415d14ec7ced3bc548219e099bc4c5d144223",
+      "rule_version": "stg-example-c:v1",
+      "strategy_id": "stg-example-c",
+      "version_file_sha256": "fb4117c17962e3d2c34c6128ee4f17ac9129ce19643992ddfcfb6f38d42a83b4"
+    },
+    {
+      "freeze_status": "frozen",
+      "lifecycle_at_freeze": "active",
+      "rule_definition_sha256": "da6a3cb4c38c34fea0fe20f3f9b588f745b24725004cf80f4433cc7f72f61336",
+      "rule_version": "stg-example-e:v1",
+      "strategy_id": "stg-example-e",
+      "version_file_sha256": "cde472bdadcdc17dafa764640bfb10159c9744bc9e2ad45b1777dd0b09dbfc8a"
+    },
+    {
+      "freeze_status": "frozen",
+      "lifecycle_at_freeze": "active",
+      "rule_definition_sha256": "54fa2628e6a8f56d5d90baee2b34f4650a5631e030276a0b81165b05ba7ff63e",
+      "rule_version": "stg-example-d:v1",
+      "strategy_id": "stg-example-d",
+      "version_file_sha256": "a08d5464c8c77ab4d99b336e87c3f0cb5dc885f35d6ce325f14d6cf2ca9a9ce5"
+    },
+    {
+      "freeze_status": "frozen",
+      "lifecycle_at_freeze": "active",
+      "rule_definition_sha256": "22529a82b19d9a0258e84f0a04895299a5dbf39aa5ca8246e0cef0e2a16995cb",
+      "rule_version": "stg-example-f:v1",
+      "strategy_id": "stg-example-f",
+      "version_file_sha256": "973cfb136299cdff1dd3baf367546c10e71793683430b1fbdf1318cd4247770b"
+    }
+  ],
+  "synthetic": true
+}
